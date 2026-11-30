@@ -2,6 +2,7 @@
 layout: page
 title: Emergence of a Shared Canonical Object Frame from In-the-Wild Videos
 short_title: Canonical Object Frame Emergence
+permalink: /projects/canonical-frame/
 img: assets/img/publication_preview/upose.png
 importance: 1
 category: research

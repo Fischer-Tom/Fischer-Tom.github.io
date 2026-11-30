@@ -68,16 +68,16 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-unified-category-level-object-detection-and-pose-estimation-from-rgb-images-using-3d-prototypes-has-been-accepted-to-iccv-2025",
           title: 'Our paper “Unified Category-Level Object Detection and Pose Estimation from RGB Images using...',
           description: "",
-          section: "News",},{id: "projects-unified-category-level-object-detection-and-pose-estimation-using-3d-prototypes-from-rgb-images",
+          section: "News",},{id: "projects-emergence-of-a-shared-canonical-object-frame-from-in-the-wild-videos",
+          title: 'Emergence of a Shared Canonical Object Frame from In-the-Wild Videos',
+          description: "",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/canonical-frame/";
+            },},{id: "projects-unified-category-level-object-detection-and-pose-estimation-using-3d-prototypes-from-rgb-images",
           title: 'Unified Category-Level Object Detection and Pose Estimation using 3D Prototypes from RGB Images...',
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/project1/";
-            },},{id: "projects-emergence-of-a-shared-canonical-object-frame-from-in-the-wild-videos",
-          title: 'Emergence of a Shared Canonical Object Frame from In-the-Wild Videos',
-          description: "",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/project2/";
             },},{
         id: 'social-email',
         title: 'email',

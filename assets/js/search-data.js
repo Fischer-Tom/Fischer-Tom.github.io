@@ -68,9 +68,12 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-unified-category-level-object-detection-and-pose-estimation-from-rgb-images-using-3d-prototypes-has-been-accepted-to-iccv-2025",
           title: 'Our paper “Unified Category-Level Object Detection and Pose Estimation from RGB Images using...',
           description: "",
+          section: "News",},{id: "news-our-paper-emergence-of-a-shared-canonical-object-frame-from-in-the-wild-videos-has-been-accepted-to-neurips-2026-check-out-the-project-page-and-the-paper-on-arxiv",
+          title: 'Our paper “Emergence of a Shared Canonical Object Frame from In-the-Wild Videos” has...',
+          description: "",
           section: "News",},{id: "projects-emergence-of-a-shared-canonical-object-frame-from-in-the-wild-videos",
           title: 'Emergence of a Shared Canonical Object Frame from In-the-Wild Videos',
-          description: "",
+          description: "A shared canonical object frame emerges from self-supervised training on ~160k in-the-wild object videos, without canonical pose labels.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/canonical-frame/";
             },},{id: "projects-unified-category-level-object-detection-and-pose-estimation-using-3d-prototypes-from-rgb-images",
@@ -78,6 +81,11 @@ ninja.data = [{
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/project1/";
+            },},{id: "projects-slalom-streaming-localization-and-long-term-object-mapping-from-video",
+          title: 'SLALOM: Streaming Localization And Long-term Object Mapping from Video',
+          description: "A streaming RGB-only system that jointly estimates camera trajectories and builds persistent, metric-scale 3D object maps.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/slalom/";
             },},{
         id: 'social-email',
         title: 'email',

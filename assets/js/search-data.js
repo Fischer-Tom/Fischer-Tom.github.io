@@ -76,9 +76,9 @@ ninja.data = [{
           description: "A shared canonical object frame emerges from self-supervised training on ~160k in-the-wild object videos, without canonical pose labels.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/canonical-frame/";
-            },},{id: "projects-unified-category-level-object-detection-and-pose-estimation-using-3d-prototypes-from-rgb-images",
-          title: 'Unified Category-Level Object Detection and Pose Estimation using 3D Prototypes from RGB Images...',
-          description: "",
+            },},{id: "projects-unified-category-level-object-detection-and-pose-estimation-from-rgb-images-using-3d-prototypes",
+          title: 'Unified Category-Level Object Detection and Pose Estimation from RGB Images using 3D Prototypes...',
+          description: "A single-stage model that jointly detects objects and estimates their category-level 9D pose from RGB images.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/project1/";
             },},{id: "projects-slalom-streaming-localization-and-long-term-object-mapping-from-video",
@@ -91,7 +91,7 @@ ninja.data = [{
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%74%6F%6D.%66%69%73%63%68%65%72@%75%74%6E.%63%6F%6D", "_blank");
+          window.open("mailto:%66%69%73%63%68%65%72%74%6F%6D@%6F%75%74%6C%6F%6F%6B.%63%6F%6D", "_blank");
         },
       },{
         id: 'social-linkedin',

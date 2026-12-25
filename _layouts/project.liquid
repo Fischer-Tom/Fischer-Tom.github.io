@@ -1,0 +1,33 @@
+---
+---
+{% comment %} Simple paper page. Front matter: title, authors, affiliations, venue, links. {% endcomment %}
+<!doctype html>
+<html lang="{{ site.lang }}">
+  <head>
+    {% include simple_head.liquid title=page.title %}
+  </head>
+
+  <body>
+    <main class="page project">
+      <header class="project-header">
+        <h1 class="name">{{ page.title }}</h1>
+        <div>{{ page.authors | markdownify }}</div>
+        {% if page.affiliations %}<div class="affiliations">{{ page.affiliations | markdownify }}</div>{% endif %}
+        <p><em>{{ page.venue }}</em></p>
+        {% if page.links %}
+          <p class="bio-links">
+            {% for link in page.links %}
+              <a href="{{ link.url }}">{{ link.name }}</a>{% unless forloop.last %} &nbsp;/&nbsp; {% endunless %}
+            {% endfor %}
+          </p>
+        {% endif %}
+      </header>
+
+      {{ content }}
+
+      <footer class="site-footer">
+        <p><a href="{{ '/' | relative_url }}">{{ site.first_name }} {{ site.last_name }}'s homepage</a></p>
+      </footer>
+    </main>
+  </body>
+</html>

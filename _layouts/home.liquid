@@ -1,0 +1,42 @@
+---
+---
+{% comment %} Single-page homepage, styled after https://jonbarron.info. Papers come from _bibliography/papers.bib. {% endcomment %}
+{% assign full_name = site.first_name | append: ' ' | append: site.last_name %}
+{% assign photo = page.photo | prepend: '/assets/img/' %}
+{% assign photo_small = photo %}
+{% if site.imagemagick.enabled %}
+  {% assign photo_small = photo | replace: '.jpg', '-480.webp' | replace: '.png', '-480.webp' %}
+{% endif %}
+<!doctype html>
+<html lang="{{ site.lang }}">
+  <head>
+    {% include simple_head.liquid title=full_name %}
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="bio">
+        <div class="bio-text">
+          <h1 class="name">{{ full_name }}</h1>
+          {{ content }}
+          <p class="bio-links">
+            <a href="mailto:{{ site.data.socials.email | encode_email }}">Email</a> &nbsp;/&nbsp;
+            <a href="{{ '/assets/pdf/CV.pdf' | relative_url }}">CV</a> &nbsp;/&nbsp;
+            <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}">Scholar</a> &nbsp;/&nbsp;
+            <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}">LinkedIn</a> &nbsp;/&nbsp;
+            <a href="https://github.com/{{ page.github_username }}">GitHub</a>
+          </p>
+        </div>
+        <div class="bio-photo">
+          <a href="{{ photo | relative_url }}"><img src="{{ photo_small | relative_url }}" alt="{{ full_name }}"></a>
+        </div>
+      </header>
+
+      <section class="papers">{% bibliography --group_by none --template home_paper %}</section>
+
+      <footer class="site-footer">
+        <p>Template adapted from <a href="https://jonbarron.info/">Jon Barron</a>.</p>
+      </footer>
+    </main>
+  </body>
+</html>

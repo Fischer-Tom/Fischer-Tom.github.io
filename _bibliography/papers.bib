@@ -3,6 +3,39 @@
 
 @string{aps = {American Physical Society,}}
 
+@article{fischer2026slalom,
+  title={SLALOM: Streaming Localization And Long-term Object Mapping from Video},
+  author={Fischer, Tom and Zhang, Xiaojie and Schmid, Lukas Rosenberger and Burgard, Wolfram and Schmid, Cordelia},
+  journal={Preprint},
+  year={2026},
+  preview={slalom.png},
+  selected={true},
+  website={https://fischer-tom.github.io/projects/slalom/},
+  tldr={A streaming, RGB-only system that turns video into a camera trajectory and a persistent, metric-scale map of 3D objects, with each improving the other.},
+}
+
+@article{zhang2026ricola,
+  title={RICOLA: Rigid Component Discovery without Labels from 3D Trajectories},
+  author={Zhang, Xiaojie and Fischer, Tom and Larsson, Viktor and Schmid, Lukas Rosenberger},
+  journal={arXiv preprint arXiv:2611.37520},
+  abbr={Preprint},
+  year={2026},
+  preview={ricola.png},
+  arxiv={2611.37520},
+  tldr={A self-supervised method that groups 3D point trajectories into rigid components by combining motion and appearance cues, without component labels or ground-truth poses.},
+}
+
+@article{zhang2026fast,
+  title={Fast Pose Tracking of Rigid Objects with Compact Pose Graph Optimization},
+  author={Zhang, Xiaojie and Fischer, Tom and Larsson, Viktor and Ilg, Eddy},
+  journal={arXiv preprint arXiv:2610.11815},
+  abbr={3DV},
+  year={2027},
+  preview={fast_pose_tracking.png},
+  arxiv={2610.11815},
+  tldr={A lightweight module on top of existing correspondence methods that keeps drift bounded in long-term 6D pose tracking of novel objects, by optimizing only relative pose constraints.},
+}
+
 @article{fischer2026emergence,
   title={Emergence of a Shared Canonical Object Frame from In-the-Wild Videos},
   author={Fischer, Tom and Sundermeyer, Martin and Kortylewski, Adam and Ilg, Eddy},
@@ -14,6 +47,21 @@
   arxiv={2606.30058},
   code={https://github.com/Fischer-Tom/Emergent-Canonical-Frame},
   website={https://fischer-tom.github.io/projects/canonical-frame/},
+  tldr={Training one model on 160k in-the-wild object videos through a shared geometric bottleneck makes a common canonical object frame emerge, without any canonical pose labels.},
+}
+
+@article{sharma2026hoi3dgen,
+  title={Hoi3DGen: Generating High-Quality Human-Object-Interactions in 3D},
+  author={Sharma, Agniv and Xie, Xianghui and Fischer, Tom and Ilg, Eddy and Pons-Moll, Gerard},
+  journal={arXiv preprint arXiv:2603.12126},
+  abbr={CVPR Findings},
+  year={2026},
+  preview={hoi3dgen.png},
+  equal={2},
+  arxiv={2603.12126},
+  code={https://github.com/agshar96/Hoi3DGen},
+  website={https://virtualhumans.mpi-inf.mpg.de/hoi3dgen/},
+  tldr={Generating high-quality textured 3D meshes of human-object interactions that closely follow a text description.},
 }
 
 @article{fischer2025unified,
@@ -23,13 +71,16 @@
   abbr={ICCV},
   year={2025},
   preview={upose.png},
-  selected={true},
-  website={https://arxiv.org/abs/2508.02157},
+  equal={2},
+  arxiv={2508.02157},
+  code={https://github.com/Fischer-Tom/unified-detection-and-pose-estimation},
+  website={https://fischer-tom.github.io/projects/project1/},
+  tldr={A single model that jointly detects objects and estimates their category-level 9D pose from RGB images, using neural mesh models as 3D prototypes.},
 }
 
 
 @inproceedings{fischer2024inemo,
-  title={inemo: Incremental neural mesh models for robust class-incremental learning},
+  title={iNeMo: Incremental Neural Mesh Models for Robust Class-Incremental Learning},
   author={Fischer, Tom and Liu, Yaoyao and Jesslen, Artur and Ahmed, Noor and Kaushik, Prakhar and Wang, Angtian and Yuille, Alan L and Kortylewski, Adam and Ilg, Eddy},
   booktitle={European conference on computer vision},
   pages={357--374},
@@ -37,8 +88,9 @@
   abbr={ECCV},
   organization={Springer},
   preview={inemo.png},
-  selected={true},
-  website={https://arxiv.org/abs/2407.09271},
+  arxiv={2407.09271},
+  code={https://github.com/Fischer-Tom/iNeMo},
+  tldr={Neural mesh models that can be extended with new classes over time, for continual learning that is robust to out-of-distribution data.},
 }
 
 @inproceedings{fischer2024neuroexplicit,
@@ -50,5 +102,6 @@
   abbr={ICML},
   organization={PMLR},
   preview={neuroflow.png},
-  website={https://arxiv.org/abs/2405.14599},
+  arxiv={2405.14599},
+  tldr={Combining explicit PDE-based diffusion with neural networks inpaints optical flow better, more robustly and with less training data than either approach alone.},
 }

@@ -309,6 +309,7 @@ filtered_bibtex_keywords:
     bibtex_show,
     blog,
     code,
+    equal,
     google_scholar_id,
     html,
     inspirehep_id,
@@ -318,6 +319,7 @@ filtered_bibtex_keywords:
     selected,
     slides,
     supp,
+    tldr,
     video,
     website,
   ]

@@ -1,29 +1,14 @@
 ---
-layout: about
+layout: home
 title: About Me
 permalink: /
-subtitle: 
-
-profile:
-  align: right
-  image: picture.jpg
-  image_circular: true # crops the image to make it circular
-  more_info: 
-
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
-
-announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
-
-latest_posts:
-  enabled: false
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+description: Tom Fischer, PhD candidate in Computer Vision at the University of Technology Nuremberg, working on 2D and 3D perception for object- and scene-level understanding.
+photo: Tom.png
+github_username: Fischer-Tom
 ---
 
-Hi -- I am a PhD candidate in Computer Vision at the University of Technology Nuremberg, working with Prof. Wolfram Burgard. My research focuses on building robust visual representations for 2D and 3D perception. I’m especially interested in object representation learning for pose estimation, where I’ve worked on category-level 9D pose estimation and frameworks that detect and infer poses directly from RGB images. More recently, I’ve been exploring self-supervised methods that reduce the need for manual annotations, with the goal of making perception systems more scalable and generalizable.
+I'm a PhD candidate in Computer Vision at the [University of Technology Nuremberg](https://www.utn.de/en/), working with [Wolfram Burgard](https://www.utn.de/person/prof-dr-wolfram-burgard-2/) and [Cordelia Schmid](https://cordeliaschmid.github.io/). I started my PhD at [Saarland University](https://www.uni-saarland.de/en/home.html) with Eddy Ilg and moved with his group to Nuremberg in 2025. Before that, I did my Master's in Computer Science and my Bachelor's in Cybersecurity in Saarbrücken.
 
-Outside of research, I enjoy cooking and experimenting with different cuisines. I also like to travel, play tennis, go bouldering, and spend time with friends.
+I'm interested in 2D and 3D perception for object- and scene-level understanding. I especially like it when structure emerges without annotations: a model that watches enough video should be able to work out by itself what an object is, how it moves, and how it is oriented. My current focus is on scenes as a whole, working towards lightweight models that localize themselves and map the objects around them from plain RGB video.
+
+Some papers are <span class="highlight">highlighted</span>.

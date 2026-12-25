@@ -1,0 +1,10 @@
+{%- comment -%} Figure for project pages. Parameters: path, alt, caption (markdown, optional), width (optional). {%- endcomment -%}
+{%- assign full = include.path | relative_url -%}
+{%- assign small = full -%}
+{%- if site.imagemagick.enabled -%}
+  {%- assign small = full | replace: '.png', '-1400.webp' | replace: '.jpg', '-1400.webp' -%}
+{%- endif -%}
+<figure>
+  <a href="{{ full }}"><img src="{{ small }}" alt="{{ include.alt | escape }}"{% if include.width %} style="width: {{ include.width }}"{% endif %}></a>
+  {% if include.caption %}<figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>{% endif %}
+</figure>

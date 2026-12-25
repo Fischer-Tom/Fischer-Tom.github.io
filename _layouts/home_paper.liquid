@@ -1,0 +1,42 @@
+---
+---
+{% assign equal = entry.equal | default: 0 | plus: 0 %}
+{% comment %} One paper row on the homepage. Used by _layouts/home.liquid through jekyll-scholar. equal={N} in the bib entry marks the first N authors as equal contributors. {% endcomment %}
+{% if entry.arxiv %}
+  {% assign arxiv_url = entry.arxiv | prepend: 'https://arxiv.org/abs/' %}
+{% endif %}
+{% assign main_url = entry.website | default: arxiv_url %}
+{% assign thumb = entry.preview | prepend: '/assets/img/publication_preview/' %}
+{% if site.imagemagick.enabled %}
+  {% assign thumb = thumb | replace: '.png', '-480.webp' | replace: '.jpg', '-480.webp' %}
+{% endif %}
+<article class="paper{% if entry.selected == 'true' %} highlighted{% endif %}">
+  <div class="paper-media">
+    {% if entry.preview %}<img src="{{ thumb | relative_url }}" alt="" loading="lazy">{% endif %}
+  </div>
+  <div class="paper-info">
+    <a class="papertitle" href="{{ main_url }}">{{ entry.title }}</a>
+    <div class="paper-authors">
+      {% for author in entry.author_array %}
+        {%- if site.scholar.last_name contains author.last and site.scholar.first_name contains author.first -%}
+          <strong>{{ author.first }} {{ author.last }}{% if forloop.index <= equal %}*{% endif %}</strong>
+        {%- else -%}
+          <span class="author">{{ author.first }} {{ author.last }}{% if forloop.index <= equal %}*{% endif %}</span>
+        {%- endif -%}
+        {%- unless forloop.last -%},{% endunless %}
+      {% endfor %}
+      {% if equal > 0 %}<span class="equal">(* equal contribution)</span>{% endif %}
+    </div>
+    <div class="paper-venue"><em>{{ entry.abbr | default: entry.journal }}</em>, {{ entry.year }}</div>
+    <div class="paper-links">
+      {% capture links %}
+        {% if entry.website %}|<a href="{{ entry.website }}">project page</a>{% endif %}
+        {% if arxiv_url %}|<a href="{{ arxiv_url }}">arXiv</a>{% endif %}
+        {% if entry.code %}|<a href="{{ entry.code }}">code</a>{% endif %}
+        {% if entry.video %}|<a href="{{ entry.video }}">video</a>{% endif %}
+      {% endcapture %}
+      {{ links | strip | remove_first: '|' | replace: '|', ' / ' }}
+    </div>
+    {% if entry.tldr %}<p class="paper-desc">{{ entry.tldr }}</p>{% endif %}
+  </div>
+</article>
